@@ -71,7 +71,7 @@ This distinction matters because two experiments using the same decay coefficien
 
 For the main experiment, I used the Oxford Flowers-102 dataset, containing images from 102 flower categories.
 
-![One Flowers-102 training image from each of the first ten classes](assets/samples.png)
+![One Flowers-102 training image from each of the first ten classes](../assets/samples.png)
 
 *Figure 1. Sample training images from the Flowers-102 dataset.*
 
@@ -108,7 +108,7 @@ The results were more complicated.
 
 <h4><strong>When Accuracy Doesn't Tell the Whole Story</strong></h4>
 
-![accuracy-vs-weight-decay.png](assets/accuracy-vs-weight-decay.png)
+![accuracy-vs-weight-decay.png](../assets/accuracy-vs-weight-decay.png)
 
 *Figure 2. Final validation accuracy across decay strengths, averaged over three seeds. Shaded regions show the range between the lowest and highest seed results.*
 
@@ -124,7 +124,7 @@ For that, we need to examine the loss.
 
 <h4><strong>A Different Story in Validation Loss</strong></h4>
 
-![val-loss-curves.png](assets/val-loss-curves.png)
+![val-loss-curves.png](../assets/val-loss-curves.png)
 
 *Figure 3. Validation loss throughout training. Darker lines represent stronger weight decay.*
 
@@ -148,7 +148,7 @@ This suggests that early stopping based on validation loss would not necessarily
 
 <h4><strong>Following the Weights</strong></h4>
 
-![weight-norm-curves.png](assets/weight-norm-curves.png)
+![weight-norm-curves.png](../assets/weight-norm-curves.png)
 
 *Figure 4. Total L2 weight norm throughout training.*
 
