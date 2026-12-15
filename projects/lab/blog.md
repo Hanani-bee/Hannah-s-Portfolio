@@ -71,7 +71,7 @@ This distinction matters because two experiments using the same decay coefficien
 
 For the main experiment, I used the Oxford Flowers-102 dataset, containing images from 102 flower categories.
 
-![One Flowers-102 training image from each of the first ten classes](samples.png)
+![One Flowers-102 training image from each of the first ten classes](/assets/samples.png)
 
 *Figure 1. Sample training images from the Flowers-102 dataset.*
 
