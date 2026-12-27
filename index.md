@@ -44,6 +44,7 @@ Python · SQL · R · Pandas · PyTorch · Git
 
 (projects)=
 
+
 ## Featured Projects
 
 ::::::{div}
@@ -64,7 +65,7 @@ Research Project · Computer Vision
 
 ### [Monocular Depth Estimation](case_study.md)
 
-Fine-tuning YOLO26n-Depth on NYU Depth V2 and comparing its performance with a pretrained model and Depth Anything V2-S, with a live demonstration of monocular depth estimation.
+Fine-tuning YOLO26n-Depth on NYU Depth V2 and comparing it with its pretrained version and Depth Anything V2-S, including a live demonstration of monocular depth estimation.
 
 :::{div}
 :class: project-cta
@@ -76,11 +77,7 @@ Read the case study →
 :::::{div}
 :class: project-card
 
-::::{div}
-:class: project-placeholder
-MINED FEELINGS
-:::
-::::
+![Mined Feelings project cover](mined-feelings.png)
 
 ::::{div}
 :class: project-card-body
@@ -90,9 +87,9 @@ MINED FEELINGS
 Data Analytics · Natural Language Processing
 :::
 
-### [Mined Feelings](projects/lab/Mined Feelings.ipynb)
+### [Mined Feelings](projects/lab/mined_feelings.ipynb)
 
-Exploring user reviews through text preprocessing, weak supervision, and sentiment analysis to identify patterns in opinions and customer experiences.
+Analyzing user reviews through text preprocessing, weak supervision, and sentiment analysis to uncover patterns in customer opinions and experiences.
 
 :::{div}
 :class: project-cta

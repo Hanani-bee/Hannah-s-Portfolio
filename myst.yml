@@ -24,7 +24,7 @@ project:
           title: Blog
         - file: case_study.md
           title: Case Study
-        - file: projects/lab/Mined Feelings.ipynb
+        - file: projects/lab/mined_feelings.ipynb
           title: Mined Feelings
 site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
