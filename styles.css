@@ -322,3 +322,333 @@ a:hover {
     color: var(--text) !important;
     margin-bottom: 5px;
 }
+
+
+/* =========================
+   Top navigation
+   ========================= */
+
+.myst-top-nav {
+    background-color: var(--bg) !important;
+    border-bottom: 1px solid var(--card-border);
+    box-shadow: none !important;
+}
+
+.myst-top-nav-item > a,
+.myst-top-nav-dropdown button {
+    color: var(--text) !important;
+    font-weight: 500 !important;
+    padding: 6px 14px !important;
+    border-radius: 999px !important;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.myst-top-nav-item > a:hover,
+.myst-top-nav-dropdown button:hover {
+    background-color: var(--hover-bg);
+    color: var(--heading) !important;
+}
+
+/* Current page. */
+.myst-top-nav-item > a[aria-current="page"] {
+    background-color: var(--active-bg);
+    color: var(--heading) !important;
+}
+
+.myst-top-nav-dropdown-items {
+    background-color: var(--card-bg) !important;
+    border: 1px solid var(--card-border);
+    border-radius: 12px !important;
+    box-shadow: var(--card-shadow-hover) !important;
+    --tw-ring-color: transparent !important;
+    padding: 6px;
+    min-width: 11rem;
+}
+
+.myst-top-nav-dropdown-item {
+    border-radius: 8px;
+}
+
+.myst-top-nav-dropdown-item[aria-current="page"] {
+    background-color: var(--active-bg) !important;
+}
+
+
+/* =========================
+   Home page
+   ========================= */
+
+/* The home page uses the full page width rather than the narrow text column. */
+.article-grid:has(.home-hero) > * {
+    grid-column: page;
+}
+
+.article-grid:has(.home-hero) > p {
+    max-width: 46rem;
+}
+
+.article-grid:has(.home-hero) > h2 {
+    margin-top: 56px !important;
+    margin-bottom: 8px !important;
+}
+
+/* Hero */
+
+.home-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: center;
+    padding: 56px 0 48px;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.home-eyebrow p,
+.project-kicker p {
+    margin: 0 !important;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted) !important;
+}
+
+.home-hero h1 {
+    font-size: clamp(2.4rem, 5vw, 3.4rem) !important;
+    margin: 12px 0 16px !important;
+}
+
+.home-hero-text > p {
+    font-size: 1.12rem;
+    max-width: 36rem;
+}
+
+.home-hero blockquote {
+    margin: 20px 0 0;
+}
+
+.home-actions p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 28px 0 0 !important;
+}
+
+.home-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 20px;
+    border: 1px solid var(--card-border);
+    border-radius: 999px;
+    background-color: var(--card-bg);
+    color: var(--heading) !important;
+    font-weight: 500;
+    text-decoration: none !important;
+    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.home-actions a:hover {
+    border-color: var(--accent);
+    background-color: var(--hover-bg);
+}
+
+.home-actions a[href="#projects"] {
+    background-color: var(--heading);
+    border-color: var(--heading);
+    color: var(--bg) !important;
+}
+
+.home-actions a[href="#projects"]:hover {
+    background-color: var(--muted);
+    border-color: var(--muted);
+    color: var(--bg) !important;
+}
+
+.home-actions .link-icon {
+    width: 14px;
+    height: 14px;
+}
+
+.home-facts {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 26px 28px;
+    box-shadow: var(--card-shadow);
+}
+
+.home-facts p {
+    margin: 0 0 18px !important;
+    line-height: 1.5;
+}
+
+.home-facts p:last-child {
+    margin-bottom: 0 !important;
+}
+
+.home-facts strong {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted) !important;
+}
+
+/* Featured project cards */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.project-card,
+.lab-card {
+    position: relative;
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    box-shadow: var(--card-shadow);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.project-card:hover,
+.lab-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.project-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    margin: 0 !important;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.project-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 20px 24px 24px;
+}
+
+.project-card-body h3 {
+    margin: 8px 0 10px !important;
+    font-size: 1.3rem !important;
+    line-height: 1.3;
+}
+
+.project-card-body > p {
+    margin: 0 0 16px !important;
+    line-height: 1.6;
+}
+
+.project-cta {
+    margin-top: auto;
+}
+
+.project-cta p {
+    margin: 0 !important;
+    font-weight: 500;
+    color: var(--link) !important;
+}
+
+.project-card:hover .project-cta p {
+    color: var(--link-hover) !important;
+}
+
+/* Whole card is clickable: the title link is stretched over the card. */
+.project-card h3,
+.lab-card h3,
+.project-card h3 .heading-text,
+.lab-card h3 .heading-text {
+    position: static !important;
+}
+
+.project-card h3 a,
+.lab-card h3 a {
+    color: var(--heading) !important;
+    text-decoration: none !important;
+}
+
+.project-card h3 a::after,
+.lab-card h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.project-card h3 a:focus-visible,
+.lab-card h3 a:focus-visible {
+    outline: none;
+}
+
+.project-card:focus-within,
+.lab-card:focus-within {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Hide the "¶" section link inside cards. */
+.project-card h3 > a[title="Link to this Section"],
+.lab-card h3 > a[title="Link to this Section"] {
+    display: none !important;
+}
+
+/* Lab task cards */
+
+.lab-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.lab-card {
+    border-radius: 12px;
+    padding: 18px 20px 20px;
+}
+
+.lab-card h3 {
+    margin: 6px 0 8px !important;
+    font-size: 1.08rem !important;
+}
+
+.lab-card > p {
+    margin: 0 !important;
+    font-size: 0.93rem;
+    line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+    .home-hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-top: 32px;
+    }
+
+    .lab-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .project-grid,
+    .lab-grid {
+        grid-template-columns: 1fr;
+    }
+}

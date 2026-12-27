@@ -12,8 +12,6 @@ project:
     - file: projects/lab/lab_index.md
       title: Lab Tasks
       children:
-        - file: projects/lab/lab_1.md
-          title: Lab Task 1
         - file: projects/lab/lab_2to4.ipynb
           title: Lab Task 2 to 4
         - file: projects/lab/lab_5.ipynb
@@ -26,10 +24,29 @@ project:
           title: Blog
         - file: case_study.md
           title: Case Study
+        - file: projects/lab/Mined Feelings.ipynb
+          title: Mined Feelings
 site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
-  
+  nav:
+    - title: Lab Tasks
+      children:
+        - title: Lab Task 2 to 4
+          url: /lab-2to4
+        - title: Lab Task 5
+          url: /lab-5
+        - title: Lab Task 6
+          url: /lab-6
+        - title: Lab Task 7
+          url: /lab-7
+    - title: Blog
+      url: /blog
+    - title: Case Study
+      url: /case-study
+    - title: Mined Feelings
+      url: /mined-feelings
   options:
+    hide_toc: true
     style: styles.css
     logo_text: "Hannah's Portfolio"
     logo: assets/logo.png
